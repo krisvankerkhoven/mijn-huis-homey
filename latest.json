@@ -1,8 +1,8 @@
 {
- "versionCode": 16,
- "versionName": "0.14",
- "file": "mijn-huis-homey-0.14.apk",
- "sha256": "926aa0821d54fa6a078a537530a82240e0e05046d76906a77c2bdef4eaa2c871",
- "size": 10717155,
- "notes": "Nieuw: de reistijd naar je werk of naar huis bovenaan de widget, met het verschil tegenover normaal. Kies je sensoren in de app bij Reistijd bovenaan toevoegen."
+ "versionCode": 17,
+ "versionName": "0.15",
+ "file": "mijn-huis-homey-0.15.apk",
+ "sha256": "86eab78a9af201e584b4888ef96664a135df0908910ae0a9bb487450538bda1d",
+ "size": 10782860,
+ "notes": "Nieuw: een melding als je koelkast of diepvriezer te lang openstaat, koffie zetten, en lichtsferen en stille vaatwasser op het startscherm. Kies je toestellen in de app."
 }
