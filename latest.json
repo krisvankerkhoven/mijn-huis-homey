@@ -1,8 +1,8 @@
 {
- "versionCode": 15,
- "versionName": "0.13",
- "file": "mijn-huis-homey-0.13.apk",
- "sha256": "8922339774d6bff0da82f8dace0df7caddd9f2c2c511be0e93192040d392f62e",
- "size": 10680235,
- "notes": "De app meldt nu zelf wanneer er een nieuwe versie is, en je kunt die meteen downloaden."
+ "versionCode": 16,
+ "versionName": "0.14",
+ "file": "mijn-huis-homey-0.14.apk",
+ "sha256": "926aa0821d54fa6a078a537530a82240e0e05046d76906a77c2bdef4eaa2c871",
+ "size": 10717155,
+ "notes": "Nieuw: de reistijd naar je werk of naar huis bovenaan de widget, met het verschil tegenover normaal. Kies je sensoren in de app bij Reistijd bovenaan toevoegen."
 }
