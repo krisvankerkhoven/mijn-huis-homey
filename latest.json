@@ -1,8 +1,8 @@
 {
- "versionCode": 17,
- "versionName": "0.15",
- "file": "mijn-huis-homey-0.15.apk",
- "sha256": "86eab78a9af201e584b4888ef96664a135df0908910ae0a9bb487450538bda1d",
- "size": 10782860,
- "notes": "Nieuw: een melding als je koelkast of diepvriezer te lang openstaat, koffie zetten, en lichtsferen en stille vaatwasser op het startscherm. Kies je toestellen in de app."
+ "versionCode": 18,
+ "versionName": "0.16",
+ "file": "mijn-huis-homey-0.16.apk",
+ "sha256": "97de8ba2e6b3cc494ae3f5a39378b54bc7e753da95318b4ec94106541e6239a5",
+ "size": 10807492,
+ "notes": "Nieuw: moods uit Homey starten, het slot van je voordeur, een melding als je brievenbus vandaag geopend is, en bij je auto wanneer deuren, koffer en ramen laatst open waren."
 }
