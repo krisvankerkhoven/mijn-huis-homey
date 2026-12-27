@@ -1,8 +1,8 @@
 {
- "versionCode": 19,
- "versionName": "0.17",
- "file": "mijn-huis-homey-0.17.apk",
- "sha256": "5eb5fca00ad473d1fe6a9ba99432910a06c403762337b641139351ebe27f3329",
- "size": 10840316,
- "notes": "Nieuw: een balk bovenaan als je voetbalclub thuis speelt, met het startuur, en een opvallende balk zodra je vuilniszakken buiten mogen."
+ "versionCode": 20,
+ "versionName": "0.18",
+ "file": "mijn-huis-homey-0.18.apk",
+ "sha256": "2b848d46df01f3da50f0d2b4fccd6a6cb814dd9515b54af1bd496a1d284d4ee4",
+ "size": 10860796,
+ "notes": "Nieuw: de tussenstand van je voetbalclub tijdens de match, met de minuut en het uur waarop de stand is opgehaald, ook voor uitmatchen."
 }
