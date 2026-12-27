@@ -1,8 +1,8 @@
 {
- "versionCode": 21,
- "versionName": "0.18.1",
- "file": "mijn-huis-homey-0.18.1.apk",
- "sha256": "4dcb1cf72a6562773627efb05c873b3d10c02e1850d6183c62f2e8fc6bb68f29",
- "size": 10864892,
- "notes": "Hersteld: de tussenstand verschijnt nu meteen na een update of na vernieuwen. In de instellingen zie je of je voetbalclub gevonden is."
+ "versionCode": 22,
+ "versionName": "0.19",
+ "file": "mijn-huis-homey-0.19.apk",
+ "sha256": "1fd98502d34880af036ad048e908f8b7f6eedc033b6310d4a5d32a388a0f19b9",
+ "size": 10873084,
+ "notes": "Nieuw: bij het laadplan van je thuisbatterij wissel je tussen vandaag en morgen, en de grafiek toont de status in de kleuren van SlimLaden."
 }
