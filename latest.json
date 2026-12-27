@@ -1,8 +1,8 @@
 {
- "versionCode": 18,
- "versionName": "0.16",
- "file": "mijn-huis-homey-0.16.apk",
- "sha256": "97de8ba2e6b3cc494ae3f5a39378b54bc7e753da95318b4ec94106541e6239a5",
- "size": 10807492,
- "notes": "Nieuw: moods uit Homey starten, het slot van je voordeur, een melding als je brievenbus vandaag geopend is, en bij je auto wanneer deuren, koffer en ramen laatst open waren."
+ "versionCode": 19,
+ "versionName": "0.17",
+ "file": "mijn-huis-homey-0.17.apk",
+ "sha256": "5eb5fca00ad473d1fe6a9ba99432910a06c403762337b641139351ebe27f3329",
+ "size": 10840316,
+ "notes": "Nieuw: een balk bovenaan als je voetbalclub thuis speelt, met het startuur, en een opvallende balk zodra je vuilniszakken buiten mogen."
 }
