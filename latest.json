@@ -1,8 +1,8 @@
 {
- "versionCode": 20,
- "versionName": "0.18",
- "file": "mijn-huis-homey-0.18.apk",
- "sha256": "2b848d46df01f3da50f0d2b4fccd6a6cb814dd9515b54af1bd496a1d284d4ee4",
- "size": 10860796,
- "notes": "Nieuw: de tussenstand van je voetbalclub tijdens de match, met de minuut en het uur waarop de stand is opgehaald, ook voor uitmatchen."
+ "versionCode": 21,
+ "versionName": "0.18.1",
+ "file": "mijn-huis-homey-0.18.1.apk",
+ "sha256": "4dcb1cf72a6562773627efb05c873b3d10c02e1850d6183c62f2e8fc6bb68f29",
+ "size": 10864892,
+ "notes": "Hersteld: de tussenstand verschijnt nu meteen na een update of na vernieuwen. In de instellingen zie je of je voetbalclub gevonden is."
 }
