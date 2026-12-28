@@ -1,8 +1,8 @@
 {
- "versionCode": 22,
- "versionName": "0.19",
- "file": "mijn-huis-homey-0.19.apk",
- "sha256": "1fd98502d34880af036ad048e908f8b7f6eedc033b6310d4a5d32a388a0f19b9",
- "size": 10873084,
- "notes": "Nieuw: bij het laadplan van je thuisbatterij wissel je tussen vandaag en morgen, en de grafiek toont de status in de kleuren van SlimLaden."
+ "versionCode": 23,
+ "versionName": "0.20",
+ "file": "mijn-huis-homey-0.20.apk",
+ "sha256": "3ef8d815b8c7183b905d4d3c728c36e7a9e317ddc07271a66d437661a6cba027",
+ "size": 10893564,
+ "notes": "Good Night op het startscherm: twee keer tikken om te starten. Vaatwasser met uitgestelde start staat op wacht in plaats van bezig. Planning en stand worden betrouwbaarder opgehaald, met een duidelijke melding zonder verbinding."
 }
