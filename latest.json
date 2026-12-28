@@ -1,8 +1,8 @@
 {
- "versionCode": 24,
- "versionName": "0.21",
- "file": "mijn-huis-homey-0.21.apk",
- "sha256": "0138923c8f441b669c8fb22478f9a4f5fe778cf9e12eb3396ca808ded412a1ef",
- "size": 10909948,
- "notes": "Lampen staan nu per verdieping en per ruimte, altijd in dezelfde volgorde. De luchtvochtigheid komt van de aparte meter in de kamer in plaats van de thermostaat."
+ "versionCode": 26,
+ "versionName": "0.23",
+ "file": "mijn-huis-homey-0.23.apk",
+ "sha256": "7a1a5bc844e83eff33f3dad3660750036318c57a654dd390850c3106cc0a7ccc",
+ "size": 10967406,
+ "notes": "Gasmeter aanpassen vanuit de app, CO₂ per ruimte met melding op het startscherm, en luchtvochtigheid van de juiste meter"
 }
