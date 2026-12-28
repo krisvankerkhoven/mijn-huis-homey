@@ -1,8 +1,8 @@
 {
- "versionCode": 23,
- "versionName": "0.20",
- "file": "mijn-huis-homey-0.20.apk",
- "sha256": "3ef8d815b8c7183b905d4d3c728c36e7a9e317ddc07271a66d437661a6cba027",
- "size": 10893564,
- "notes": "Good Night op het startscherm: twee keer tikken om te starten. Vaatwasser met uitgestelde start staat op wacht in plaats van bezig. Planning en stand worden betrouwbaarder opgehaald, met een duidelijke melding zonder verbinding."
+ "versionCode": 24,
+ "versionName": "0.21",
+ "file": "mijn-huis-homey-0.21.apk",
+ "sha256": "0138923c8f441b669c8fb22478f9a4f5fe778cf9e12eb3396ca808ded412a1ef",
+ "size": 10909948,
+ "notes": "Lampen staan nu per verdieping en per ruimte, altijd in dezelfde volgorde. De luchtvochtigheid komt van de aparte meter in de kamer in plaats van de thermostaat."
 }
