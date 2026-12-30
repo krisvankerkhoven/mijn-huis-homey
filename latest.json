@@ -1,8 +1,8 @@
 {
- "versionCode": 26,
- "versionName": "0.23",
- "file": "mijn-huis-homey-0.23.apk",
- "sha256": "7a1a5bc844e83eff33f3dad3660750036318c57a654dd390850c3106cc0a7ccc",
- "size": 10967406,
- "notes": "Gasmeter aanpassen vanuit de app, CO₂ per ruimte met melding op het startscherm, en luchtvochtigheid van de juiste meter"
+ "versionCode": 27,
+ "versionName": "0.24",
+ "file": "mijn-huis-homey-0.24.apk",
+ "sha256": "dac48cae5e73bacac54ed335a57181387be6a311dbe3aeb70f3cdad3ccd68e07",
+ "size": 11000230,
+ "notes": "Nieuw: het startscherm toont welke pakjes vandaag verwacht worden en welke op een afhaalpunt liggen. Dit vraagt een eenmalige instelling."
 }
