@@ -1,8 +1,8 @@
 {
- "versionCode": 27,
- "versionName": "0.24",
- "file": "mijn-huis-homey-0.24.apk",
- "sha256": "dac48cae5e73bacac54ed335a57181387be6a311dbe3aeb70f3cdad3ccd68e07",
- "size": 11000230,
- "notes": "Nieuw: het startscherm toont welke pakjes vandaag verwacht worden en welke op een afhaalpunt liggen. Dit vraagt een eenmalige instelling."
+ "versionCode": 28,
+ "versionName": "0.25",
+ "file": "mijn-huis-homey-0.25.apk",
+ "sha256": "9cbeb4df666d085e6ce2af5e3125891d1be6b5ab8f1f9c52f732a86489079dba",
+ "size": 11037206,
+ "notes": "Robotstofzuigers: zien welke bezig is, pauzeren, naar het station sturen, en per ruimte enkel stofzuigen of enkel dweilen"
 }
