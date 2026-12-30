@@ -1,8 +1,8 @@
 {
- "versionCode": 28,
- "versionName": "0.25",
- "file": "mijn-huis-homey-0.25.apk",
- "sha256": "9cbeb4df666d085e6ce2af5e3125891d1be6b5ab8f1f9c52f732a86489079dba",
- "size": 11037206,
- "notes": "Robotstofzuigers: zien welke bezig is, pauzeren, naar het station sturen, en per ruimte enkel stofzuigen of enkel dweilen"
+ "versionCode": 29,
+ "versionName": "0.26",
+ "file": "mijn-huis-homey-0.26.apk",
+ "sha256": "86f73af789ef29ab9dbdbcc62b71ac375fdf3f9b8a97b4aaa43496d4118c5fb2",
+ "size": 11061782,
+ "notes": "Stroomprijs en thuisbatterij onder elkaar met uitleg per moment, melding als SlimLaden niet bereikbaar is, en temperatuur van de aparte thermometer in elke ruimte."
 }
