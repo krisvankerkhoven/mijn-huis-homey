@@ -1,8 +1,8 @@
 {
- "versionCode": 29,
- "versionName": "0.26",
- "file": "mijn-huis-homey-0.26.apk",
- "sha256": "86f73af789ef29ab9dbdbcc62b71ac375fdf3f9b8a97b4aaa43496d4118c5fb2",
+ "versionCode": 30,
+ "versionName": "0.27",
+ "file": "mijn-huis-homey-0.27.apk",
+ "sha256": "2191453a7d343a91011135fcf40b04fadb1c699baca633bcd552719b796533a6",
  "size": 11061782,
- "notes": "Stroomprijs en thuisbatterij onder elkaar met uitleg per moment, melding als SlimLaden niet bereikbaar is, en temperatuur van de aparte thermometer in elke ruimte."
+ "notes": "Herstel: geen valse melding meer dat SlimLaden niet bereikbaar is. De aparte thermometer per ruimte, de brievenbus en de melding van een open koelkastdeur werken nu juist."
 }
