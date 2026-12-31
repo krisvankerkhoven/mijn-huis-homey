@@ -1,8 +1,8 @@
 {
- "versionCode": 30,
- "versionName": "0.27",
- "file": "mijn-huis-homey-0.27.apk",
- "sha256": "2191453a7d343a91011135fcf40b04fadb1c699baca633bcd552719b796533a6",
- "size": 11061782,
- "notes": "Herstel: geen valse melding meer dat SlimLaden niet bereikbaar is. De aparte thermometer per ruimte, de brievenbus en de melding van een open koelkastdeur werken nu juist."
+ "versionCode": 31,
+ "versionName": "0.28",
+ "file": "mijn-huis-homey-0.28.apk",
+ "sha256": "28d9d6ed3b3976bcecbfe30bc5b603291849a190182817f575431781185b446b",
+ "size": 11065878,
+ "notes": "Zijn de prijzen van morgen nog niet bekend, dan toont de energiepagina een voorspelling, duidelijk gemerkt als simulatie. Een op het toestel ingestelde uitgestelde start wordt nu zo genoemd."
 }
