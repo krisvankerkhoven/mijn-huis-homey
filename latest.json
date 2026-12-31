@@ -1,8 +1,8 @@
 {
- "versionCode": 31,
- "versionName": "0.28",
- "file": "mijn-huis-homey-0.28.apk",
- "sha256": "28d9d6ed3b3976bcecbfe30bc5b603291849a190182817f575431781185b446b",
- "size": 11065878,
- "notes": "Zijn de prijzen van morgen nog niet bekend, dan toont de energiepagina een voorspelling, duidelijk gemerkt als simulatie. Een op het toestel ingestelde uitgestelde start wordt nu zo genoemd."
+ "versionCode": 32,
+ "versionName": "0.29",
+ "file": "mijn-huis-homey-0.29.apk",
+ "sha256": "da828c4752b141ee74326fb757c9e263d11747e16cfa24f5cb61bdde15ebd572",
+ "size": 11082262,
+ "notes": "Kies je een uur voor de vaatwasser, dan stelt Homey dat in op het toestel. Meldingen bij een open deur en wanneer met de echte prijzen een ander uur goedkoper is, met Verzet en Laat zo."
 }
